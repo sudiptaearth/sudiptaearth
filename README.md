@@ -1,6 +1,6 @@
 ### Hi, I'm Sudipta 👋
 
-Module Lead at Sopra Steria, with 5+ years of experience specializing in backend development using Java and Spring Boot.
+Specialist - Software Engineering at LTM, with 5+ years of experience specializing in backend development using Java and Spring Boot.
 
 I focus on building and leading the design of robust, maintainable backend systems, and enjoy exploring tools that make development workflows smarter and more efficient.
 
